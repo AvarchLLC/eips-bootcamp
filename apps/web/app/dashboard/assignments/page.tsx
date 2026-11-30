@@ -54,7 +54,7 @@ export default function AssignmentsPage() {
       <DashboardShell>
         <div className="flex items-center justify-center h-96">
           <div className="w-full flex items-center justify-center py-20">
-            <LoadingScreen text="LOADING LEARNING MODULE..." fullScreen={false} />
+            <LoadingScreen text="LOADING ASSIGNMENTS..." fullScreen={false} />
           </div>
         </div>
       </DashboardShell>
