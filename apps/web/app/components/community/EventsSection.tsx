@@ -81,17 +81,17 @@ export const EventsSection: React.FC = () => {
   return (
     <div className="relative w-full">
       {/* Background ambient lighting */}
-      <div className="pointer-events-none absolute -left-20 top-1/4 h-80 w-80 rounded-full bg-[#075945]/15 blur-[120px]" />
+      <div className="pointer-events-none absolute -left-20 top-1/4 h-80 w-80 rounded-full bg-[#075945]/8 blur-[120px]" />
       <div className="pointer-events-none absolute -right-20 bottom-10 h-72 w-72 rounded-full bg-[#f8bd36]/10 blur-[130px]" />
 
       {/* Section Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-12 border-b border-white/10">
+      <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-12 border-b border-[#075945]/12">
         <div className="max-w-2xl">
           <div className="flex items-center gap-2 mb-3">
-            <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#075945]/40 text-[#61d9b9] border border-[#61d9b9]/30">
+            <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#075945]/10 text-[#075945] border border-[#075945]/20">
               <GraduationCap size={15} />
             </span>
-            <span className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#61d9b9]">
+            <span className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#075945]">
               Events &amp; Workshops
             </span>
             <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#f8bd36]" />
@@ -103,10 +103,10 @@ export const EventsSection: React.FC = () => {
             </span>
           </div>
 
-          <h2 className="font-sans text-[clamp(2.5rem,5vw,4rem)] font-black leading-[1.02] tracking-tight text-white">
+          <h2 className="font-sans text-[clamp(2.5rem,5vw,4rem)] font-black leading-[1.02] tracking-tight text-[#111]">
             College Events
           </h2>
-          <p className="mt-4 text-[16px] sm:text-[18px] text-white/70 max-w-xl font-medium leading-relaxed">
+          <p className="mt-4 text-[16px] sm:text-[18px] text-[#555] max-w-xl font-medium leading-relaxed">
             Hands-on bootcamps, technical workshops, and hackathons bringing Ethereum education directly to campus classrooms.
           </p>
         </div>
@@ -119,8 +119,8 @@ export const EventsSection: React.FC = () => {
               onClick={() => setSelectedType(type)}
               className={`rounded-full px-3.5 py-1.5 text-xs font-bold capitalize transition-all duration-200 ${
                 selectedType === type
-                  ? 'bg-[#61d9b9] text-black shadow-md shadow-[#61d9b9]/25'
-                  : 'bg-white/10 text-white/80 hover:bg-white/20 border border-white/10'
+                  ? 'bg-[#075945] text-white shadow-[4px_4px_0px_#61d9b9]'
+                  : 'bg-white text-[#444] hover:bg-[#f7f8f2] border border-[#075945]/15'
               }`}
             >
               {type === 'all' ? 'All Events' : type}
@@ -134,7 +134,7 @@ export const EventsSection: React.FC = () => {
         {filteredEvents.map((event) => (
           <article
             key={event.id}
-            className="group flex flex-col rounded-2xl border border-white/10 bg-[#0a1a15]/80 backdrop-blur-md overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:border-[#61d9b9]/50 hover:shadow-2xl hover:shadow-[#075945]/30"
+            className="group flex flex-col rounded-2xl border border-[#075945]/12 bg-white overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:border-[#075945]/40 shadow-[5px_5px_0px_rgba(7,89,69,0.10)]"
           >
             {/* Event Poster Image with Aspect Ratio and Zoom Effect */}
             <div className="relative aspect-[16/10] w-full overflow-hidden bg-black/40">
@@ -174,22 +174,22 @@ export const EventsSection: React.FC = () => {
             {/* Event Details Content */}
             <div className="p-6 flex flex-1 flex-col justify-between">
               <div>
-                <h4 className="font-sans text-xl font-bold leading-snug tracking-tight text-white group-hover:text-[#61d9b9] transition-colors line-clamp-2">
+                <h4 className="font-sans text-xl font-bold leading-snug tracking-tight text-[#111] group-hover:text-[#075945] transition-colors line-clamp-2">
                   {event.title}
                 </h4>
 
-                <p className="mt-3 text-sm text-white/70 line-clamp-2 leading-relaxed">
+                <p className="mt-3 text-sm text-[#555] line-clamp-2 leading-relaxed">
                   {event.description}
                 </p>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-white/60">
-                <span className="flex items-center gap-1.5 font-medium text-white/80">
-                  <Users size={14} className="text-[#61d9b9]" />
+              <div className="mt-6 pt-4 border-t border-[#075945]/10 flex items-center justify-between text-xs text-[#666]">
+                <span className="flex items-center gap-1.5 font-medium text-[#444]">
+                  <Users size={14} className="text-[#075945]" />
                   <span>{event.attendees}</span>
                 </span>
 
-                <span className="inline-flex items-center gap-1 font-bold text-[#61d9b9] group-hover:translate-x-1 transition-transform">
+                <span className="inline-flex items-center gap-1 font-bold text-[#075945] group-hover:translate-x-1 transition-transform">
                   View Recap
                   <ArrowRight size={14} />
                 </span>
