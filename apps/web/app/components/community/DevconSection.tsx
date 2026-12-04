@@ -152,17 +152,17 @@ export function DevconSection() {
                 loading="lazy"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
-              {item.featured && (
+              {/* {item.featured && (
                 <div className="absolute inset-0 flex items-center justify-center">
-                  {/* <div
+                  <div
                     className="relative -rotate-6 bg-[#f8e099] px-5 py-4 text-center text-[21px] font-bold leading-[1.05] text-[#222] shadow-[4px_8px_16px_rgba(0,0,0,0.18)]"
                     style={{ fontFamily: '"Caveat", cursive' }}
                   >
                     <span className="absolute -top-3 left-[28%] h-5 w-14 -rotate-12 bg-[#93cba3]/90 shadow-sm" />
                     EIPtheFuture
-                  </div> */}
+                  </div>
                 </div>
-              )}
+              )} */}
               <div className="absolute inset-0 bg-gradient-to-t from-[#06100e]/75 via-transparent to-transparent" />
             </div>
             <div className="p-5">
